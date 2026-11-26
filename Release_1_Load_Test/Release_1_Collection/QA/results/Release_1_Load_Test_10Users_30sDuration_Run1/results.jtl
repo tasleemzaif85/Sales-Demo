@@ -1,0 +1,260 @@
+timeStamp,elapsed,label,responseCode,responseMessage,threadName,dataType,success,failureMessage,bytes,sentBytes,grpThreads,allThreads,URL,Latency,IdleTime,Connect
+1795694426941,119,Login (get access + refresh token),200,OK,Thread Group 1-4,text,true,,2908,264,10,10,https://dummyjson.com/auth/login,113,0,74
+1795694426723,337,Login (get access + refresh token),200,OK,Thread Group 1-1,text,true,,2904,264,10,10,https://dummyjson.com/auth/login,334,0,291
+1795694426744,314,Login (get access + refresh token),200,OK,Thread Group 1-2,text,true,,2910,264,10,10,https://dummyjson.com/auth/login,307,0,270
+1795694426842,218,Login (get access + refresh token),200,OK,Thread Group 1-3,text,true,,2906,264,10,10,https://dummyjson.com/auth/login,209,0,172
+1795694427033,66,Login (get access + refresh token),200,OK,Thread Group 1-5,text,true,,2902,264,10,10,https://dummyjson.com/auth/login,66,0,34
+1795694427132,65,Login (get access + refresh token),200,OK,Thread Group 1-6,text,true,,2904,264,10,10,https://dummyjson.com/auth/login,65,0,23
+1795694427235,54,Login (get access + refresh token),200,OK,Thread Group 1-7,text,true,,2900,264,10,10,https://dummyjson.com/auth/login,54,0,25
+1795694427329,47,Login (get access + refresh token),200,OK,Thread Group 1-8,text,true,,2907,264,10,10,https://dummyjson.com/auth/login,46,0,25
+1795694427428,41,Login (get access + refresh token),200,OK,Thread Group 1-9,text,true,,2905,264,10,10,https://dummyjson.com/auth/login,41,0,24
+1795694427528,39,Login (get access + refresh token),200,OK,Thread Group 1-10,text,true,,2907,264,10,10,https://dummyjson.com/auth/login,39,0,22
+1795694428084,24,Get Authenticated User (me),200,OK,Thread Group 1-3,text,true,,2488,539,10,10,https://dummyjson.com/auth/me,23,0,0
+1795694428084,29,Get Authenticated User (me),200,OK,Thread Group 1-4,text,true,,2489,539,10,10,https://dummyjson.com/auth/me,29,0,0
+1795694428084,29,Get Authenticated User (me),200,OK,Thread Group 1-1,text,true,,2479,539,10,10,https://dummyjson.com/auth/me,29,0,0
+1795694428101,17,Get Authenticated User (me),200,OK,Thread Group 1-5,text,true,,2484,539,10,10,https://dummyjson.com/auth/me,16,0,0
+1795694428084,37,Get Authenticated User (me),200,OK,Thread Group 1-2,text,true,,2483,539,10,10,https://dummyjson.com/auth/me,37,0,0
+1795694428198,27,Get Authenticated User (me),200,OK,Thread Group 1-6,text,true,,2485,539,10,10,https://dummyjson.com/auth/me,27,0,0
+1795694428290,36,Get Authenticated User (me),200,OK,Thread Group 1-7,text,true,,2487,539,10,10,https://dummyjson.com/auth/me,36,0,0
+1795694428377,36,Get Authenticated User (me),200,OK,Thread Group 1-8,text,true,,2497,539,10,10,https://dummyjson.com/auth/me,35,0,0
+1795694428470,20,Get Authenticated User (me),200,OK,Thread Group 1-9,text,true,,2486,539,10,10,https://dummyjson.com/auth/me,20,0,0
+1795694428568,17,Get Authenticated User (me),200,OK,Thread Group 1-10,text,true,,2480,539,10,10,https://dummyjson.com/auth/me,17,0,0
+1795694429109,17,Refresh Token,200,OK,Thread Group 1-3,text,true,,2727,979,10,10,https://dummyjson.com/auth/refresh,17,0,0
+1795694429114,23,Refresh Token,200,OK,Thread Group 1-4,text,true,,2734,979,10,10,https://dummyjson.com/auth/refresh,23,0,0
+1795694429122,17,Refresh Token,200,OK,Thread Group 1-2,text,true,,2729,979,10,10,https://dummyjson.com/auth/refresh,17,0,0
+1795694429114,26,Refresh Token,200,OK,Thread Group 1-1,text,true,,2734,979,10,10,https://dummyjson.com/auth/refresh,26,0,0
+1795694429118,38,Refresh Token,200,OK,Thread Group 1-5,text,true,,2730,979,10,10,https://dummyjson.com/auth/refresh,38,0,0
+1795694429226,31,Refresh Token,200,OK,Thread Group 1-6,text,true,,2730,979,10,10,https://dummyjson.com/auth/refresh,31,0,0
+1795694429327,28,Refresh Token,200,OK,Thread Group 1-7,text,true,,2732,979,10,10,https://dummyjson.com/auth/refresh,28,0,0
+1795694429414,36,Refresh Token,200,OK,Thread Group 1-8,text,true,,2734,979,10,10,https://dummyjson.com/auth/refresh,36,0,0
+1795694429491,28,Refresh Token,200,OK,Thread Group 1-9,text,true,,2736,979,10,10,https://dummyjson.com/auth/refresh,28,0,0
+1795694429586,31,Refresh Token,200,OK,Thread Group 1-10,text,true,,2732,979,10,10,https://dummyjson.com/auth/refresh,31,0,0
+1795694430138,15,Login (alias: /user/login),200,OK,Thread Group 1-4,text,true,,2901,648,10,10,https://dummyjson.com/user/login,15,0,0
+1795694430140,17,Login (alias: /user/login),200,OK,Thread Group 1-1,text,true,,2905,648,10,10,https://dummyjson.com/user/login,17,0,0
+1795694430127,34,Login (alias: /user/login),200,OK,Thread Group 1-3,text,true,,2906,648,10,10,https://dummyjson.com/user/login,34,0,0
+1795694430140,30,Login (alias: /user/login),200,OK,Thread Group 1-2,text,true,,2906,648,10,10,https://dummyjson.com/user/login,30,0,0
+1795694430157,34,Login (alias: /user/login),200,OK,Thread Group 1-5,text,true,,2902,648,10,10,https://dummyjson.com/user/login,33,0,0
+1795694430258,29,Login (alias: /user/login),200,OK,Thread Group 1-6,text,true,,2912,648,10,10,https://dummyjson.com/user/login,29,0,0
+1795694430356,15,Login (alias: /user/login),200,OK,Thread Group 1-7,text,true,,2905,648,10,10,https://dummyjson.com/user/login,15,0,0
+1795694430451,21,Login (alias: /user/login),200,OK,Thread Group 1-8,text,true,,2899,648,10,10,https://dummyjson.com/user/login,21,0,0
+1795694430520,16,Login (alias: /user/login),200,OK,Thread Group 1-9,text,true,,2905,648,10,10,https://dummyjson.com/user/login,16,0,0
+1795694430618,28,Login (alias: /user/login),200,OK,Thread Group 1-10,text,true,,2904,648,10,10,https://dummyjson.com/user/login,28,0,0
+1795694431161,20,Get Authenticated User (alias: /user/me),200,OK,Thread Group 1-3,text,true,,2486,539,10,10,https://dummyjson.com/user/me,19,0,0
+1795694431155,30,Get Authenticated User (alias: /user/me),200,OK,Thread Group 1-4,text,true,,2495,539,10,10,https://dummyjson.com/user/me,30,0,0
+1795694431170,20,Get Authenticated User (alias: /user/me),200,OK,Thread Group 1-2,text,true,,2490,539,10,10,https://dummyjson.com/user/me,20,0,0
+1795694431158,44,Get Authenticated User (alias: /user/me),200,OK,Thread Group 1-1,text,true,,2487,539,10,10,https://dummyjson.com/user/me,44,0,0
+1795694431191,18,Get Authenticated User (alias: /user/me),200,OK,Thread Group 1-5,text,true,,2488,539,10,10,https://dummyjson.com/user/me,18,0,0
+1795694431288,41,Get Authenticated User (alias: /user/me),200,OK,Thread Group 1-6,text,true,,2489,539,10,10,https://dummyjson.com/user/me,41,0,0
+1795694431372,26,Get Authenticated User (alias: /user/me),200,OK,Thread Group 1-7,text,true,,2483,539,10,10,https://dummyjson.com/user/me,26,0,0
+1795694431473,16,Get Authenticated User (alias: /user/me),200,OK,Thread Group 1-8,text,true,,2486,539,10,10,https://dummyjson.com/user/me,16,0,0
+1795694431536,32,Get Authenticated User (alias: /user/me),200,OK,Thread Group 1-9,text,true,,2485,539,10,10,https://dummyjson.com/user/me,32,0,0
+1795694431647,26,Get Authenticated User (alias: /user/me),200,OK,Thread Group 1-10,text,true,,2487,539,10,10,https://dummyjson.com/user/me,25,0,0
+1795694432181,15,Test Route - GET,200,OK,Thread Group 1-3,text,true,,1070,536,10,10,https://dummyjson.com/test,15,0,0
+1795694432185,17,Test Route - GET,200,OK,Thread Group 1-4,text,true,,1066,536,10,10,https://dummyjson.com/test,17,0,0
+1795694432190,34,Test Route - GET,200,OK,Thread Group 1-2,text,true,,1073,536,10,10,https://dummyjson.com/test,34,0,0
+1795694432209,31,Test Route - GET,200,OK,Thread Group 1-5,text,true,,1071,536,10,10,https://dummyjson.com/test,30,0,0
+1795694432203,43,Test Route - GET,200,OK,Thread Group 1-1,text,true,,1075,536,10,10,https://dummyjson.com/test,43,0,0
+1795694432330,32,Test Route - GET,200,OK,Thread Group 1-6,text,true,,1075,536,10,10,https://dummyjson.com/test,32,0,0
+1795694432399,32,Test Route - GET,200,OK,Thread Group 1-7,text,true,,1077,536,10,10,https://dummyjson.com/test,32,0,0
+1795694432490,17,Test Route - GET,200,OK,Thread Group 1-8,text,true,,1070,536,10,10,https://dummyjson.com/test,17,0,0
+1795694432576,28,Test Route - GET,200,OK,Thread Group 1-9,text,true,,1069,536,10,10,https://dummyjson.com/test,28,0,0
+1795694432673,16,Test Route - GET,200,OK,Thread Group 1-10,text,true,,1070,536,10,10,https://dummyjson.com/test,16,0,0
+1795694433197,17,Test Route - POST,200,OK,Thread Group 1-3,text,true,,1069,583,10,10,https://dummyjson.com/test,17,0,0
+1795694433203,26,Test Route - POST,200,OK,Thread Group 1-4,text,true,,1068,583,10,10,https://dummyjson.com/test,26,0,0
+1795694433225,16,Test Route - POST,200,OK,Thread Group 1-2,text,true,,1067,583,10,10,https://dummyjson.com/test,16,0,0
+1795694433247,14,Test Route - POST,200,OK,Thread Group 1-1,text,true,,1071,583,10,10,https://dummyjson.com/test,14,0,0
+1795694433240,29,Test Route - POST,200,OK,Thread Group 1-5,text,true,,1082,583,10,10,https://dummyjson.com/test,29,0,0
+1795694433363,18,Test Route - POST,200,OK,Thread Group 1-6,text,true,,1071,583,10,10,https://dummyjson.com/test,18,0,0
+1795694433432,25,Test Route - POST,200,OK,Thread Group 1-7,text,true,,1078,583,10,10,https://dummyjson.com/test,25,0,0
+1795694433507,19,Test Route - POST,200,OK,Thread Group 1-8,text,true,,1081,583,10,10,https://dummyjson.com/test,19,0,0
+1795694433605,15,Test Route - POST,200,OK,Thread Group 1-9,text,true,,1079,583,10,10,https://dummyjson.com/test,15,0,0
+1795694433690,15,Test Route - POST,200,OK,Thread Group 1-10,text,true,,1071,583,10,10,https://dummyjson.com/test,15,0,0
+1795694434215,27,Test Route - PUT,200,OK,Thread Group 1-3,text,true,,1077,590,10,10,https://dummyjson.com/test,27,0,0
+1795694434230,14,Test Route - PUT,200,OK,Thread Group 1-4,text,true,,1068,590,10,10,https://dummyjson.com/test,14,0,0
+1795694434242,17,Test Route - PUT,200,OK,Thread Group 1-2,text,true,,1070,590,10,10,https://dummyjson.com/test,17,0,0
+1795694434262,15,Test Route - PUT,200,OK,Thread Group 1-1,text,true,,1068,590,10,10,https://dummyjson.com/test,15,0,0
+1795694434269,20,Test Route - PUT,200,OK,Thread Group 1-5,text,true,,1072,590,10,10,https://dummyjson.com/test,20,0,0
+1795694434382,17,Test Route - PUT,200,OK,Thread Group 1-6,text,true,,1070,590,10,10,https://dummyjson.com/test,17,0,0
+1795694434458,16,Test Route - PUT,200,OK,Thread Group 1-7,text,true,,1070,590,10,10,https://dummyjson.com/test,16,0,0
+1795694434527,16,Test Route - PUT,200,OK,Thread Group 1-8,text,true,,1076,590,10,10,https://dummyjson.com/test,16,0,0
+1795694434621,16,Test Route - PUT,200,OK,Thread Group 1-9,text,true,,1064,590,10,10,https://dummyjson.com/test,16,0,0
+1795694434706,15,Test Route - PUT,200,OK,Thread Group 1-10,text,true,,1068,590,10,10,https://dummyjson.com/test,15,0,0
+1795694435243,17,Test Route - PATCH,200,OK,Thread Group 1-3,text,true,,1076,592,10,10,https://dummyjson.com/test,17,0,0
+1795694435244,17,Test Route - PATCH,200,OK,Thread Group 1-4,text,true,,1074,592,10,10,https://dummyjson.com/test,17,0,0
+1795694435259,32,Test Route - PATCH,200,OK,Thread Group 1-2,text,true,,1073,592,10,10,https://dummyjson.com/test,31,0,0
+1795694435277,26,Test Route - PATCH,200,OK,Thread Group 1-1,text,true,,1077,592,10,10,https://dummyjson.com/test,26,0,0
+1795694435289,28,Test Route - PATCH,200,OK,Thread Group 1-5,text,true,,1079,592,10,10,https://dummyjson.com/test,28,0,0
+1795694435400,75,Test Route - PATCH,200,OK,Thread Group 1-6,text,true,,1077,592,10,10,https://dummyjson.com/test,75,0,0
+1795694435475,14,Test Route - PATCH,200,OK,Thread Group 1-7,text,true,,1076,592,10,10,https://dummyjson.com/test,14,0,0
+1795694435544,19,Test Route - PATCH,200,OK,Thread Group 1-8,text,true,,1084,592,10,10,https://dummyjson.com/test,19,0,0
+1795694435638,14,Test Route - PATCH,200,OK,Thread Group 1-9,text,true,,1072,592,10,10,https://dummyjson.com/test,14,0,0
+1795694435722,15,Test Route - PATCH,200,OK,Thread Group 1-10,text,true,,1080,592,10,10,https://dummyjson.com/test,15,0,0
+1795694436260,16,Test Route - DELETE,200,OK,Thread Group 1-3,text,true,,1077,558,10,10,https://dummyjson.com/test,16,0,0
+1795694436261,16,Test Route - DELETE,200,OK,Thread Group 1-4,text,true,,1069,558,10,10,https://dummyjson.com/test,16,0,0
+1795694436304,15,Test Route - DELETE,200,OK,Thread Group 1-1,text,true,,1079,558,10,10,https://dummyjson.com/test,15,0,0
+1795694436291,28,Test Route - DELETE,200,OK,Thread Group 1-2,text,true,,1074,558,10,10,https://dummyjson.com/test,28,0,0
+1795694436318,29,Test Route - DELETE,200,OK,Thread Group 1-5,text,true,,1084,558,10,10,https://dummyjson.com/test,29,0,0
+1795694436489,15,Test Route - DELETE,200,OK,Thread Group 1-7,text,true,,1069,558,10,10,https://dummyjson.com/test,15,0,0
+1795694436476,29,Test Route - DELETE,200,OK,Thread Group 1-6,text,true,,1076,558,10,10,https://dummyjson.com/test,29,0,0
+1795694436564,16,Test Route - DELETE,200,OK,Thread Group 1-8,text,true,,1077,558,10,10,https://dummyjson.com/test,16,0,0
+1795694436653,26,Test Route - DELETE,200,OK,Thread Group 1-9,text,true,,1080,558,10,10,https://dummyjson.com/test,26,0,0
+1795694436738,28,Test Route - DELETE,200,OK,Thread Group 1-10,text,true,,1072,558,10,10,https://dummyjson.com/test,28,0,0
+1795694437276,18,Get Caller IP Address,200,OK,Thread Group 1-3,text,true,,1120,534,10,10,https://dummyjson.com/ip,18,0,0
+1795694437277,27,Get Caller IP Address,200,OK,Thread Group 1-4,text,true,,1118,534,10,10,https://dummyjson.com/ip,27,0,0
+1795694437320,13,Get Caller IP Address,200,OK,Thread Group 1-1,text,true,,1114,534,10,10,https://dummyjson.com/ip,13,0,0
+1795694437320,17,Get Caller IP Address,200,OK,Thread Group 1-2,text,true,,1120,534,10,10,https://dummyjson.com/ip,17,0,0
+1795694437347,15,Get Caller IP Address,200,OK,Thread Group 1-5,text,true,,1123,534,10,10,https://dummyjson.com/ip,15,0,0
+1795694437504,14,Get Caller IP Address,200,OK,Thread Group 1-7,text,true,,1115,534,10,10,https://dummyjson.com/ip,14,0,0
+1795694437505,16,Get Caller IP Address,200,OK,Thread Group 1-6,text,true,,1115,534,10,10,https://dummyjson.com/ip,16,0,0
+1795694437581,19,Get Caller IP Address,200,OK,Thread Group 1-8,text,true,,1122,534,10,10,https://dummyjson.com/ip,19,0,0
+1795694437680,32,Get Caller IP Address,200,OK,Thread Group 1-9,text,true,,1115,534,10,10,https://dummyjson.com/ip,32,0,0
+1795694437767,12,Get Caller IP Address,200,OK,Thread Group 1-10,text,true,,1114,534,10,10,https://dummyjson.com/ip,12,0,0
+1795694438294,18,Get All Products,200,OK,Thread Group 1-3,text,true,,45190,540,10,10,https://dummyjson.com/products,16,0,0
+1795694438304,19,Get All Products,200,OK,Thread Group 1-4,text,true,,45198,540,10,10,https://dummyjson.com/products,17,0,0
+1795694438334,15,Get All Products,200,OK,Thread Group 1-1,text,true,,45190,540,10,10,https://dummyjson.com/products,13,0,0
+1795694438337,31,Get All Products,200,OK,Thread Group 1-2,text,true,,45189,540,10,10,https://dummyjson.com/products,29,0,0
+1795694438362,28,Get All Products,200,OK,Thread Group 1-5,text,true,,45183,540,10,10,https://dummyjson.com/products,27,0,0
+1795694438519,27,Get All Products,200,OK,Thread Group 1-7,text,true,,45187,540,10,10,https://dummyjson.com/products,26,0,0
+1795694438521,39,Get All Products,200,OK,Thread Group 1-6,text,true,,45189,540,10,10,https://dummyjson.com/products,38,0,0
+1795694438600,17,Get All Products,200,OK,Thread Group 1-8,text,true,,45188,540,10,10,https://dummyjson.com/products,16,0,0
+1795694438713,14,Get All Products,200,OK,Thread Group 1-9,text,true,,45190,540,10,10,https://dummyjson.com/products,13,0,0
+1795694438780,14,Get All Products,200,OK,Thread Group 1-10,text,true,,45182,540,10,10,https://dummyjson.com/products,13,0,0
+1795694439324,31,Get Products - Paginated,200,OK,Thread Group 1-3,text,true,,16571,556,10,10,https://dummyjson.com/products?limit=10&skip=0,30,0,0
+1795694439330,25,Get Products - Paginated,200,OK,Thread Group 1-4,text,true,,16568,556,10,10,https://dummyjson.com/products?limit=10&skip=0,24,0,0
+1795694439351,22,Get Products - Paginated,200,OK,Thread Group 1-1,text,true,,16568,556,10,10,https://dummyjson.com/products?limit=10&skip=0,21,0,0
+1795694439371,17,Get Products - Paginated,200,OK,Thread Group 1-2,text,true,,16568,556,10,10,https://dummyjson.com/products?limit=10&skip=0,17,0,0
+1795694439393,41,Get Products - Paginated,200,OK,Thread Group 1-5,text,true,,16571,556,10,10,https://dummyjson.com/products?limit=10&skip=0,40,0,0
+1795694439548,20,Get Products - Paginated,200,OK,Thread Group 1-7,text,true,,16564,556,10,10,https://dummyjson.com/products?limit=10&skip=0,20,0,0
+1795694439562,19,Get Products - Paginated,200,OK,Thread Group 1-6,text,true,,16570,556,10,10,https://dummyjson.com/products?limit=10&skip=0,18,0,0
+1795694439619,19,Get Products - Paginated,200,OK,Thread Group 1-8,text,true,,16564,556,10,10,https://dummyjson.com/products?limit=10&skip=0,19,0,0
+1795694439729,27,Get Products - Paginated,200,OK,Thread Group 1-9,text,true,,16571,556,10,10,https://dummyjson.com/products?limit=10&skip=0,26,0,0
+1795694439795,20,Get Products - Paginated,200,OK,Thread Group 1-10,text,true,,16568,556,10,10,https://dummyjson.com/products?limit=10&skip=0,20,0,0
+1795694440355,25,Get Products - Sorted,200,OK,Thread Group 1-4,text,true,,42628,563,10,10,https://dummyjson.com/products?sortBy=price&order=asc,24,0,0
+1795694440355,27,Get Products - Sorted,200,OK,Thread Group 1-3,text,true,,42633,563,10,10,https://dummyjson.com/products?sortBy=price&order=asc,26,0,0
+1795694440373,44,Get Products - Sorted,200,OK,Thread Group 1-1,text,true,,42623,563,10,10,https://dummyjson.com/products?sortBy=price&order=asc,43,0,0
+1795694440389,32,Get Products - Sorted,200,OK,Thread Group 1-2,text,true,,42628,563,10,10,https://dummyjson.com/products?sortBy=price&order=asc,30,0,0
+1795694440434,21,Get Products - Sorted,200,OK,Thread Group 1-5,text,true,,42635,563,10,10,https://dummyjson.com/products?sortBy=price&order=asc,20,0,0
+1795694440569,41,Get Products - Sorted,200,OK,Thread Group 1-7,text,true,,42634,563,10,10,https://dummyjson.com/products?sortBy=price&order=asc,41,0,0
+1795694440581,42,Get Products - Sorted,200,OK,Thread Group 1-6,text,true,,42634,563,10,10,https://dummyjson.com/products?sortBy=price&order=asc,42,0,0
+1795694440639,24,Get Products - Sorted,200,OK,Thread Group 1-8,text,true,,42627,563,10,10,https://dummyjson.com/products?sortBy=price&order=asc,23,0,0
+1795694440756,26,Get Products - Sorted,200,OK,Thread Group 1-9,text,true,,42640,563,10,10,https://dummyjson.com/products?sortBy=price&order=asc,25,0,0
+1795694441381,17,Get Products - Field Selection,200,OK,Thread Group 1-4,text,true,,3288,568,10,10,"https://dummyjson.com/products?select=title,price,category",17,0,0
+1795694441382,18,Get Products - Field Selection,200,OK,Thread Group 1-3,text,true,,3292,568,10,10,"https://dummyjson.com/products?select=title,price,category",18,0,0
+1795694441417,20,Get Products - Field Selection,200,OK,Thread Group 1-1,text,true,,3292,568,10,10,"https://dummyjson.com/products?select=title,price,category",20,0,0
+1795694441421,18,Get Products - Field Selection,200,OK,Thread Group 1-2,text,true,,3290,568,10,10,"https://dummyjson.com/products?select=title,price,category",18,0,0
+1795694441456,15,Get Products - Field Selection,200,OK,Thread Group 1-5,text,true,,3296,568,10,10,"https://dummyjson.com/products?select=title,price,category",15,0,0
+1795694440816,786,Get Products - Sorted,200,OK,Thread Group 1-10,text,true,,42633,563,10,10,https://dummyjson.com/products?sortBy=price&order=asc,785,0,0
+1795694441611,15,Get Products - Field Selection,200,OK,Thread Group 1-7,text,true,,3294,568,10,10,"https://dummyjson.com/products?select=title,price,category",15,0,0
+1795694441624,16,Get Products - Field Selection,200,OK,Thread Group 1-6,text,true,,3296,568,10,10,"https://dummyjson.com/products?select=title,price,category",16,0,0
+1795694441664,20,Get Products - Field Selection,200,OK,Thread Group 1-8,text,true,,3292,568,10,10,"https://dummyjson.com/products?select=title,price,category",20,0,0
+1795694441784,28,Get Products - Field Selection,200,OK,Thread Group 1-9,text,true,,3301,568,10,10,"https://dummyjson.com/products?select=title,price,category",28,0,0
+1795694442604,16,Get Products - Field Selection,200,OK,Thread Group 1-10,text,true,,3290,568,10,10,"https://dummyjson.com/products?select=title,price,category",16,0,0
+1795694442400,2020,Get Products - Simulate Delay (perf testing),200,OK,Thread Group 1-4,text,true,,45160,551,10,10,https://dummyjson.com/products?delay=2000,2019,0,0
+1795694442401,2034,Get Products - Simulate Delay (perf testing),200,OK,Thread Group 1-3,text,true,,45159,551,10,10,https://dummyjson.com/products?delay=2000,2033,0,0
+1795694442440,2027,Get Products - Simulate Delay (perf testing),200,OK,Thread Group 1-2,text,true,,45164,551,10,10,https://dummyjson.com/products?delay=2000,2026,0,0
+1795694442439,2033,Get Products - Simulate Delay (perf testing),200,OK,Thread Group 1-1,text,true,,45157,551,10,10,https://dummyjson.com/products?delay=2000,2033,0,0
+1795694442472,2021,Get Products - Simulate Delay (perf testing),200,OK,Thread Group 1-5,text,true,,45158,551,10,10,https://dummyjson.com/products?delay=2000,2020,0,0
+1795694442628,2020,Get Products - Simulate Delay (perf testing),200,OK,Thread Group 1-7,text,true,,45168,551,10,10,https://dummyjson.com/products?delay=2000,2019,0,0
+1795694442642,2020,Get Products - Simulate Delay (perf testing),200,OK,Thread Group 1-6,text,true,,45158,551,10,10,https://dummyjson.com/products?delay=2000,2020,0,0
+1795694442685,2023,Get Products - Simulate Delay (perf testing),200,OK,Thread Group 1-8,text,true,,45162,551,10,10,https://dummyjson.com/products?delay=2000,2022,0,0
+1795694442813,2030,Get Products - Simulate Delay (perf testing),200,OK,Thread Group 1-9,text,true,,45159,551,10,10,https://dummyjson.com/products?delay=2000,2030,0,0
+1795694445420,14,Get Product By Id,200,OK,Thread Group 1-4,text,true,,2602,542,10,10,https://dummyjson.com/products/1,14,0,0
+1795694445435,16,Get Product By Id,200,OK,Thread Group 1-3,text,true,,2600,542,10,10,https://dummyjson.com/products/1,16,0,0
+1795694445468,15,Get Product By Id,200,OK,Thread Group 1-2,text,true,,2612,542,10,10,https://dummyjson.com/products/1,15,0,0
+1795694445493,13,Get Product By Id,200,OK,Thread Group 1-5,text,true,,2596,542,10,10,https://dummyjson.com/products/1,13,0,0
+1795694445473,35,Get Product By Id,200,OK,Thread Group 1-1,text,true,,2599,542,10,10,https://dummyjson.com/products/1,35,0,0
+1795694443621,2038,Get Products - Simulate Delay (perf testing),200,OK,Thread Group 1-10,text,true,,45159,551,10,10,https://dummyjson.com/products?delay=2000,2037,0,0
+1795694445649,11,Get Product By Id,200,OK,Thread Group 1-7,text,true,,2606,542,10,10,https://dummyjson.com/products/1,11,0,0
+1795694445663,15,Get Product By Id,200,OK,Thread Group 1-6,text,true,,2604,542,10,10,https://dummyjson.com/products/1,15,0,0
+1795694445708,26,Get Product By Id,200,OK,Thread Group 1-8,text,true,,2599,542,10,10,https://dummyjson.com/products/1,26,0,0
+1795694445844,12,Get Product By Id,200,OK,Thread Group 1-9,text,true,,2600,542,10,10,https://dummyjson.com/products/1,12,0,0
+1795694446435,20,Search Products,200,OK,Thread Group 1-4,text,true,,38347,555,10,10,https://dummyjson.com/products/search?q=phone,19,0,0
+1795694446452,24,Search Products,200,OK,Thread Group 1-3,text,true,,38343,555,10,10,https://dummyjson.com/products/search?q=phone,23,0,0
+1795694446484,20,Search Products,200,OK,Thread Group 1-2,text,true,,38345,555,10,10,https://dummyjson.com/products/search?q=phone,19,0,0
+1795694446507,23,Search Products,200,OK,Thread Group 1-5,text,true,,38343,555,10,10,https://dummyjson.com/products/search?q=phone,22,0,0
+1795694446508,22,Search Products,200,OK,Thread Group 1-1,text,true,,38347,555,10,10,https://dummyjson.com/products/search?q=phone,21,0,0
+1795694446660,13,Get Product By Id,200,OK,Thread Group 1-10,text,true,,2604,542,10,10,https://dummyjson.com/products/1,12,0,0
+1795694446661,17,Search Products,200,OK,Thread Group 1-7,text,true,,38343,555,10,10,https://dummyjson.com/products/search?q=phone,16,0,0
+1795694446678,17,Search Products,200,OK,Thread Group 1-6,text,true,,38347,555,10,10,https://dummyjson.com/products/search?q=phone,17,0,0
+1795694446735,24,Search Products,200,OK,Thread Group 1-8,text,true,,38351,555,10,10,https://dummyjson.com/products/search?q=phone,23,0,0
+1795694446857,21,Search Products,200,OK,Thread Group 1-9,text,true,,38353,555,10,10,https://dummyjson.com/products/search?q=phone,20,0,0
+1795694447456,18,Get Product Categories,200,OK,Thread Group 1-4,text,true,,3585,551,10,10,https://dummyjson.com/products/categories,18,0,0
+1795694447505,15,Get Product Categories,200,OK,Thread Group 1-2,text,true,,3577,551,10,10,https://dummyjson.com/products/categories,15,0,0
+1795694447530,15,Get Product Categories,200,OK,Thread Group 1-1,text,true,,3573,551,10,10,https://dummyjson.com/products/categories,15,0,0
+1795694447530,17,Get Product Categories,200,OK,Thread Group 1-5,text,true,,3571,551,10,10,https://dummyjson.com/products/categories,17,0,0
+1795694447673,32,Search Products,200,OK,Thread Group 1-10,text,true,,38354,555,10,10,https://dummyjson.com/products/search?q=phone,32,0,0
+1795694447696,13,Get Product Categories,200,OK,Thread Group 1-6,text,true,,3581,551,10,10,https://dummyjson.com/products/categories,13,0,0
+1795694447679,31,Get Product Categories,200,OK,Thread Group 1-7,text,true,,3580,551,10,10,https://dummyjson.com/products/categories,31,0,0
+1795694447760,20,Get Product Categories,200,OK,Thread Group 1-8,text,true,,3577,551,10,10,https://dummyjson.com/products/categories,20,0,0
+1795694447878,17,Get Product Categories,200,OK,Thread Group 1-9,text,true,,3583,551,10,10,https://dummyjson.com/products/categories,16,0,0
+1795694447476,730,Get Product Categories,200,OK,Thread Group 1-3,text,true,,3576,551,10,10,https://dummyjson.com/products/categories,730,0,0
+1795694448475,13,Get Product Category List,200,OK,Thread Group 1-4,text,true,,1392,554,10,10,https://dummyjson.com/products/category-list,13,0,0
+1795694448521,31,Get Product Category List,200,OK,Thread Group 1-2,text,true,,1385,554,10,10,https://dummyjson.com/products/category-list,31,0,0
+1795694448546,13,Get Product Category List,200,OK,Thread Group 1-1,text,true,,1388,554,10,10,https://dummyjson.com/products/category-list,13,0,0
+1795694448548,12,Get Product Category List,200,OK,Thread Group 1-5,text,true,,1384,554,10,10,https://dummyjson.com/products/category-list,12,0,0
+1795694448706,16,Get Product Categories,200,OK,Thread Group 1-10,text,true,,3581,551,10,10,https://dummyjson.com/products/categories,16,0,0
+1795694448710,13,Get Product Category List,200,OK,Thread Group 1-7,text,true,,1388,554,10,10,https://dummyjson.com/products/category-list,13,0,0
+1795694448710,28,Get Product Category List,200,OK,Thread Group 1-6,text,true,,1383,554,10,10,https://dummyjson.com/products/category-list,28,0,0
+1795694448781,16,Get Product Category List,200,OK,Thread Group 1-8,text,true,,1384,554,10,10,https://dummyjson.com/products/category-list,16,0,0
+1795694448895,16,Get Product Category List,200,OK,Thread Group 1-9,text,true,,1388,554,10,10,https://dummyjson.com/products/category-list,16,0,0
+1795694449207,21,Get Product Category List,200,OK,Thread Group 1-3,text,true,,1388,554,10,10,https://dummyjson.com/products/category-list,21,0,0
+1795694449489,16,Get Products By Category,200,OK,Thread Group 1-4,text,true,,8475,556,10,10,https://dummyjson.com/products/category/beauty,16,0,0
+1795694449553,18,Get Products By Category,200,OK,Thread Group 1-2,text,true,,8473,556,10,10,https://dummyjson.com/products/category/beauty,18,0,0
+1795694449559,17,Get Products By Category,200,OK,Thread Group 1-1,text,true,,8485,556,10,10,https://dummyjson.com/products/category/beauty,17,0,0
+1795694449561,33,Get Products By Category,200,OK,Thread Group 1-5,text,true,,8474,556,10,10,https://dummyjson.com/products/category/beauty,33,0,0
+1795694449723,18,Get Products By Category,200,OK,Thread Group 1-7,text,true,,8471,556,10,10,https://dummyjson.com/products/category/beauty,18,0,0
+1795694449738,20,Get Products By Category,200,OK,Thread Group 1-6,text,true,,8475,556,10,10,https://dummyjson.com/products/category/beauty,20,0,0
+1795694449722,36,Get Product Category List,200,OK,Thread Group 1-10,text,true,,1397,554,10,10,https://dummyjson.com/products/category-list,36,0,0
+1795694449797,19,Get Products By Category,200,OK,Thread Group 1-8,text,true,,8477,556,10,10,https://dummyjson.com/products/category/beauty,19,0,0
+1795694449912,18,Get Products By Category,200,OK,Thread Group 1-9,text,true,,8477,556,10,10,https://dummyjson.com/products/category/beauty,18,0,0
+1795694450228,22,Get Products By Category,200,OK,Thread Group 1-3,text,true,,8471,556,10,10,https://dummyjson.com/products/category/beauty,22,0,0
+1795694450505,26,Add New Product,201,Created,Thread Group 1-4,text,true,,1221,1163,10,10,https://dummyjson.com/products/add,26,0,0
+1795694450571,16,Add New Product,201,Created,Thread Group 1-2,text,true,,1212,1163,10,10,https://dummyjson.com/products/add,16,0,0
+1795694450577,16,Add New Product,201,Created,Thread Group 1-1,text,true,,1212,1163,10,10,https://dummyjson.com/products/add,16,0,0
+1795694450594,31,Add New Product,201,Created,Thread Group 1-5,text,true,,1213,1163,10,10,https://dummyjson.com/products/add,31,0,0
+1795694450742,14,Add New Product,201,Created,Thread Group 1-7,text,true,,1212,1163,10,10,https://dummyjson.com/products/add,14,0,0
+1795694450758,13,Add New Product,201,Created,Thread Group 1-6,text,true,,1210,1163,10,10,https://dummyjson.com/products/add,13,0,0
+1795694450759,35,Get Products By Category,200,OK,Thread Group 1-10,text,true,,8476,556,10,10,https://dummyjson.com/products/category/beauty,35,0,0
+1795694450817,16,Add New Product,201,Created,Thread Group 1-8,text,true,,1216,1163,10,10,https://dummyjson.com/products/add,16,0,0
+1795694450931,33,Add New Product,201,Created,Thread Group 1-9,text,true,,1217,1163,10,10,https://dummyjson.com/products/add,33,0,0
+1795694451251,16,Add New Product,201,Created,Thread Group 1-3,text,true,,1214,1163,10,10,https://dummyjson.com/products/add,16,0,0
+1795694451532,55,Update Product (PUT),200,OK,Thread Group 1-4,text,true,,1584,596,10,10,https://dummyjson.com/products/1,55,0,0
+1795694451588,17,Update Product (PUT),200,OK,Thread Group 1-2,text,true,,1580,596,10,10,https://dummyjson.com/products/1,17,0,0
+1795694451594,18,Update Product (PUT),200,OK,Thread Group 1-1,text,true,,1578,596,10,10,https://dummyjson.com/products/1,18,0,0
+1795694451626,17,Update Product (PUT),200,OK,Thread Group 1-5,text,true,,1580,596,10,10,https://dummyjson.com/products/1,17,0,0
+1795694451756,16,Update Product (PUT),200,OK,Thread Group 1-7,text,true,,1584,596,10,10,https://dummyjson.com/products/1,16,0,0
+1795694451770,16,Update Product (PUT),200,OK,Thread Group 1-6,text,true,,1574,596,10,10,https://dummyjson.com/products/1,16,0,0
+1795694451794,15,Add New Product,201,Created,Thread Group 1-10,text,true,,1216,1163,10,10,https://dummyjson.com/products/add,15,0,0
+1795694451833,17,Update Product (PUT),200,OK,Thread Group 1-8,text,true,,1580,596,10,10,https://dummyjson.com/products/1,17,0,0
+1795694451963,18,Update Product (PUT),200,OK,Thread Group 1-9,text,true,,1582,596,10,10,https://dummyjson.com/products/1,18,0,0
+1795694452267,27,Update Product (PUT),200,OK,Thread Group 1-3,text,true,,1577,596,10,10,https://dummyjson.com/products/1,27,0,0
+1795694452587,15,Update Product (PATCH),200,OK,Thread Group 1-4,text,true,,1601,588,10,10,https://dummyjson.com/products/1,15,0,0
+1795694452605,15,Update Product (PATCH),200,OK,Thread Group 1-2,text,true,,1597,588,10,10,https://dummyjson.com/products/1,15,0,0
+1795694452611,20,Update Product (PATCH),200,OK,Thread Group 1-1,text,true,,1597,588,10,10,https://dummyjson.com/products/1,20,0,0
+1795694452643,15,Update Product (PATCH),200,OK,Thread Group 1-5,text,true,,1591,588,10,10,https://dummyjson.com/products/1,15,0,0
+1795694452772,30,Update Product (PATCH),200,OK,Thread Group 1-7,text,true,,1596,588,10,10,https://dummyjson.com/products/1,30,0,0
+1795694452787,27,Update Product (PATCH),200,OK,Thread Group 1-6,text,true,,1592,588,10,10,https://dummyjson.com/products/1,27,0,0
+1795694452809,17,Update Product (PUT),200,OK,Thread Group 1-10,text,true,,1576,596,10,10,https://dummyjson.com/products/1,17,0,0
+1795694452851,16,Update Product (PATCH),200,OK,Thread Group 1-8,text,true,,1595,588,10,10,https://dummyjson.com/products/1,16,0,0
+1795694452981,16,Update Product (PATCH),200,OK,Thread Group 1-9,text,true,,1599,588,10,10,https://dummyjson.com/products/1,16,0,0
+1795694453295,21,Update Product (PATCH),200,OK,Thread Group 1-3,text,true,,1597,588,10,10,https://dummyjson.com/products/1,21,0,0
+1795694453603,17,Delete Product,200,OK,Thread Group 1-4,text,true,,2629,564,10,10,https://dummyjson.com/products/1,17,0,0
+1795694453621,35,Delete Product,200,OK,Thread Group 1-2,text,true,,2626,564,10,10,https://dummyjson.com/products/1,35,0,0
+1795694453631,42,Delete Product,200,OK,Thread Group 1-1,text,true,,2638,564,10,10,https://dummyjson.com/products/1,42,0,0
+1795694453658,16,Delete Product,200,OK,Thread Group 1-5,text,true,,2629,564,10,10,https://dummyjson.com/products/1,16,0,0
+1795694453803,17,Delete Product,200,OK,Thread Group 1-7,text,true,,2623,564,10,10,https://dummyjson.com/products/1,17,0,0
+1795694453814,18,Delete Product,200,OK,Thread Group 1-6,text,true,,2627,564,10,10,https://dummyjson.com/products/1,18,0,0
+1795694453827,15,Update Product (PATCH),200,OK,Thread Group 1-10,text,true,,1597,588,10,10,https://dummyjson.com/products/1,15,0,0
+1795694453868,19,Delete Product,200,OK,Thread Group 1-8,text,true,,2629,564,10,10,https://dummyjson.com/products/1,19,0,0
+1795694453997,18,Delete Product,200,OK,Thread Group 1-9,text,true,,2629,564,10,10,https://dummyjson.com/products/1,17,0,0
+1795694454317,17,Delete Product,200,OK,Thread Group 1-3,text,true,,2627,564,10,10,https://dummyjson.com/products/1,17,0,0
+1795694454621,18,Get All Carts,200,OK,Thread Group 1-4,text,true,,31127,537,10,10,https://dummyjson.com/carts,18,0,0
+1795694454656,19,Get All Carts,200,OK,Thread Group 1-2,text,true,,31129,537,9,9,https://dummyjson.com/carts,18,0,0
+1795694454675,18,Get All Carts,200,OK,Thread Group 1-5,text,true,,31121,537,8,8,https://dummyjson.com/carts,18,0,0
+1795694454673,23,Get All Carts,200,OK,Thread Group 1-1,text,true,,31125,537,7,7,https://dummyjson.com/carts,22,0,0
+1795694454821,24,Get All Carts,200,OK,Thread Group 1-7,text,true,,31131,537,6,6,https://dummyjson.com/carts,24,0,0
+1795694454833,17,Get All Carts,200,OK,Thread Group 1-6,text,true,,31133,537,5,5,https://dummyjson.com/carts,17,0,0
+1795694454842,19,Delete Product,200,OK,Thread Group 1-10,text,true,,2633,564,4,4,https://dummyjson.com/products/1,19,0,0
+1795694454888,20,Get All Carts,200,OK,Thread Group 1-8,text,true,,31131,537,3,3,https://dummyjson.com/carts,19,0,0
+1795694455015,18,Get All Carts,200,OK,Thread Group 1-9,text,true,,31133,537,2,2,https://dummyjson.com/carts,18,0,0
+1795694455335,20,Get All Carts,200,OK,Thread Group 1-3,text,true,,31129,537,1,1,https://dummyjson.com/carts,20,0,0

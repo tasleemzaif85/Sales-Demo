@@ -45,6 +45,18 @@
       "iter_mode": "duration",
       "loops": 1,
       "duration": 30,
+      "status": "generated"
+    },
+    {
+      "id": 12,
+      "name": "Release 1 Load Test - 2 Loops",
+      "engine": "jmeter",
+      "test_type": "load",
+      "vusers": 10,
+      "rampup": 5,
+      "iter_mode": "loops",
+      "loops": 2,
+      "duration": 300,
       "status": "pending"
     }
   ],
