@@ -1,0 +1,65 @@
+{
+  "project": {
+    "id": 3,
+    "name": "Release 1 Load Test",
+    "description": "",
+    "uuid": "612213"
+  },
+  "collection": {
+    "id": 13,
+    "name": "Release 1 Collection",
+    "description": "",
+    "source_type": "postman",
+    "environments": [
+      "QA"
+    ],
+    "endpoint_count": 108
+  },
+  "environment": "QA",
+  "rules": [
+    {
+      "id": 16,
+      "metric": "Response Time",
+      "operator": ">",
+      "unit": "ms",
+      "severity": "error",
+      "value": "1000"
+    },
+    {
+      "id": 17,
+      "metric": "Error Rate",
+      "operator": ">",
+      "unit": "%",
+      "severity": "error",
+      "value": "5"
+    }
+  ],
+  "test_plans": [
+    {
+      "id": 11,
+      "name": "Release 1 Load Test",
+      "engine": "jmeter",
+      "test_type": "load",
+      "vusers": 10,
+      "rampup": 1,
+      "iter_mode": "duration",
+      "loops": 1,
+      "duration": 30,
+      "status": "pending"
+    }
+  ],
+  "config": {
+    "urls": [
+      {
+        "protocol": "https",
+        "url": "dummyjson.com",
+        "port": ""
+      },
+      {
+        "protocol": "https",
+        "url": "dummyjson.com",
+        "port": "443"
+      }
+    ]
+  }
+}
